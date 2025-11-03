@@ -31,13 +31,13 @@ select * from bestbuy.employees where FirstName like 'j&';
 select * from bestbuy.products where name = 'macbook';
 
 -- find all products that are on sale
-select * from besbuy.products where onsale = 1;
+select * from bestbuy.products where onsale = 1;
 
 -- find the average price of all products
-select avg(products.proce) from bestbuy.products;
+select avg(products.price) from bestbuy.products;
 
 -- find all Geek Squad employees who don't have a middle initial
-select * from bestbuy.employees as e where e.MiddleInitial is null and e.tittle =-'geek squad';
+select * from bestbuy.employees as e where e.MiddleInitial is null and e.Title ='geek squad';
 
 -- find all products from the products table whose stock level is in the range -- of 500 to 1200. Order by Price from least to greatest. Hint: Use the between keyword
 select * from bestbuy.products where StockLevel between 500 and 1200 order by price;
